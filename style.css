@@ -1,0 +1,33 @@
+table{
+    border: 1px groove red;
+    margin: 100px auto;
+}
+td{
+    height:30px;
+    width: 0px;
+}
+#white{
+    background-color: white;
+}
+#black{
+    background-color: black;
+}
+.table2{
+    
+    border: 1px groove red;
+    margin: 100px auto;
+    
+    
+    
+}
+td{
+    height:30px;
+    width: 30px;
+
+}
+#white{
+    background-color: white;
+}
+#black{
+    background-color: black;
+}
